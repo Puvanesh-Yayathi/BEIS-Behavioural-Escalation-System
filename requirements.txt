@@ -1,0 +1,14 @@
+pandas
+numpy
+transformers
+sentence-transformers
+xgboost
+torch
+shap
+networkx
+streamlit
+hdbscan
+scikit-learn
+openpyxl
+plotly
+matplotlib

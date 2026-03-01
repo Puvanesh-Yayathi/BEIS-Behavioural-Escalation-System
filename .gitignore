@@ -1,0 +1,26 @@
+# Environments
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project specific
+# We ignore raw data & generated models to save git size
+data/
+models/
+*.xlsx
+*.csv
+*.pkl
+
+# Streamlit
+.streamlit/
